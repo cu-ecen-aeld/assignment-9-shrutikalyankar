@@ -3,7 +3,7 @@
 # aesd-char-driver
 #
 ################################################################################
-AESD_CHAR_DRIVER_VERSION = 273330f838d312f9a457fcfc9976e257a6147bb9
+AESD_CHAR_DRIVER_VERSION = 747610d6b8fd795da53fb930ba7916ca944cda91
 AESD_CHAR_DRIVER_SITE = git@github.com:cu-ecen-aeld/assignments-3-and-later-shrutikalyankar.git
 AESD_CHAR_DRIVER_SITE_METHOD = git
 AESD_CHAR_DRIVER_GIT_SUBMODULES = YES
