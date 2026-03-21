@@ -5,5 +5,4 @@ This repository contains assignment starter code for buildroot based assignments
 It also contains instructions related to modifying your buildroot project to use with supported hardware platforms.  See [this wiki page](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware) for details.
 
 Acknowledgements: 
-1. Used claude to help with this assignment when I had been stuck on an issue for long: https://claude.ai/share/6380dfc1-4b78-4183-8462-585c4e723453
-2. Used chatgpt to figure out things to fix in code from previous assignment: https://chatgpt.com/share/69add457-e234-8006-96c4-b5a21272416b
+1. https://claude.ai/share/ff9c052d-154a-46c4-ae64-d14d2835a611 - Used claude with initial setup and understanding requirements of the assignment. Took help for code from lecture videos.
